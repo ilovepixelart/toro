@@ -33,6 +33,14 @@
         "Topic :: System :: Distributed Computing",
         "Typing :: Typed"
       ]
+    },
+    {
+      "scenario": "import_surface",
+      "key": "version",
+      "pr": 168,
+      "change": "The installed package reports the new patch version.",
+      "published": "1.1.1",
+      "candidate": "1.1.2"
     }
   ]
 }
